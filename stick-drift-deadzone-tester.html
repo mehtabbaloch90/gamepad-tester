@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Stick Drift &amp; Deadzone Tester - Test Controller Sticks</title>
+
+    <meta
+      name="description"
+      content="Test your controller for stick drift, deadzone behavior, and circularity with an online gamepad tester. Check analog stick movement directly in your browser."
+    />
+
+
+    <link rel="canonical" href="https://gamepad-testers.com/stick-drift-deadzone-tester" />
+    <link rel="stylesheet" href="css/drift.css" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/website.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="site-header"></header>
+
+    <main class="gpt-tool" data-gpt-drift>
+      <!-- Interactive tester -->
+      <div class="gpt-top">
+        <div>
+          <h1>Stick Drift, Deadzone &amp; Circularity Tester</h1>
+
+          <p class="gpt-lead">
+            Leave sticks untouched to observe centre deviation, or move them
+            through their full range to measure radial consistency.
+          </p>
+        </div>
+
+        <span class="gpt-status" data-status aria-live="polite">
+          No controller detected
+        </span>
+      </div>
+
+      <div class="gpt-actions">
+        <label>
+          Deadzone
+          <input
+            data-deadzone
+            type="range"
+            min="0"
+            max="30"
+            value="10"
+          />
+          <output data-dz>10%</output>
+        </label>
+
+        <button data-reset type="button">Reset samples</button>
+      </div>
+
+      <div class="gpt-grid" style="margin-top: 16px">
+        <section class="gpt-panel gpt-panel--wide">
+          <div class="gpt-grid">
+            <div class="gpt-panel" style="grid-column: span 6">
+              <h2>Left stick</h2>
+
+              <div class="gpt-stick">
+                <i class="gpt-stick-dot" data-dot="left"></i>
+              </div>
+
+              <p data-left>Waiting for input</p>
+            </div>
+
+            <div class="gpt-panel" style="grid-column: span 6">
+              <h2>Right stick</h2>
+
+              <div class="gpt-stick">
+                <i class="gpt-stick-dot" data-dot="right"></i>
+              </div>
+
+              <p data-right>Waiting for input</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="gpt-panel gpt-panel--side">
+          <h2>Diagnostic indicator</h2>
+
+          <div class="gpt-metrics">
+            <div class="gpt-metric">
+              <span>Left drift</span>
+              <strong data-left-drift>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Right drift</span>
+              <strong data-right-drift>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Max radius</span>
+              <strong data-radius>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Circularity consistency</span>
+              <strong data-circularity>Collecting</strong>
+            </div>
+          </div>
+
+          <p class="gpt-warning">
+            Circularity compares the smallest and largest sampled radius across
+            16 directions. Browser readings are diagnostic indicators only.
+          </p>
+        </aside>
+      </div>
+
+      <!-- SEO content -->
+      <section class="tool-copy wrap">
+        <p class="eyebrow">Gamepad Tester</p>
+
+        <h2>What Is a Stick Drift and Deadzone Tester?</h2>
+        <p>
+          Test your controller's analog sticks for
+          <strong>stick drift, deadzone, and circularity</strong> with a browser
+          based controller tester. If a joystick moves when you're not touching
+          it, doesn't reach its expected range, or behaves inconsistently around
+          the center, this type of test can help you investigate the problem.
+        </p>
+
+        <p>
+          This page focuses specifically on
+          <strong>gamepad stick drift testing and deadzone testing</strong>
+          rather than general button testing.
+        </p>
+
+        <h2>How to Test for Stick Drift</h2>
+
+        <h3>1. Connect Your Controller</h3>
+
+        <p>
+          Connect your gamepad to your computer using a supported USB or
+          Bluetooth connection.
+        </p>
+
+        <p>
+          Make sure the controller is detected by the browser before starting
+          the test.
+        </p>
+
+        <h3>2. Leave the Stick Untouched</h3>
+
+        <p>
+          Place the controller on a stable surface and don't touch either
+          analog stick. Watch the stick position shown by the tester.
+        </p>
+
+        <p>
+          A healthy stick should generally remain close to its center position
+          when released. If the displayed position moves without you touching
+          the stick, that can indicate possible <strong>stick drift</strong>.
+        </p>
+
+        <h3>3. Move the Stick Around</h3>
+
+        <p>Slowly move the stick:</p>
+
+        <ul>
+          <li>Up</li>
+          <li>Down</li>
+          <li>Left</li>
+          <li>Right</li>
+          <li>Diagonally</li>
+          <li>Around its complete range</li>
+        </ul>
+
+        <p>
+          Release it and check whether it consistently returns toward the
+          center.
+        </p>
+
+        <h2>What Is Stick Drift?</h2>
+
+        <p>
+          <strong>Stick drift</strong> happens when an analog stick reports
+          movement even though you're not intentionally moving it.
+        </p>
+
+        <p>You might notice drift when:</p>
+
+        <ul>
+          <li>A character moves by itself</li>
+          <li>A camera slowly turns</li>
+          <li>A menu cursor moves without input</li>
+          <li>
+            The tester shows changing stick values while the stick is
+            untouched
+          </li>
+        </ul>
+
+        <p>
+          A drift test can help you determine whether unwanted analog input is
+          being reported.
+        </p>
+
+        <p>
+          However, a small amount of variation around the center does not
+          automatically mean the controller is physically defective. The
+          controller, calibration, and software deadzone can all affect what
+          you see.
+        </p>
+
+        <h2>Gamepad Stick Drift Tester</h2>
+
+        <p>
+          A <strong>gamepad stick drift tester</strong> lets you observe the
+          live position of your analog sticks.
+        </p>
+
+        <p>Watch the reported position while the stick is:</p>
+
+        <ol>
+          <li>Completely untouched</li>
+          <li>Moved slowly</li>
+          <li>Moved to its maximum positions</li>
+          <li>Released back to center</li>
+        </ol>
+
+        <p>
+          Testing both sticks is important because drift can affect one stick
+          while the other continues working normally.
+        </p>
+
+        <h3>Test Both Analog Sticks</h3>
+
+        <p>Repeat the same procedure for:</p>
+
+        <ul>
+          <li>Left analog stick</li>
+          <li>Right analog stick</li>
+        </ul>
+
+        <p>
+          Don't assume that because one stick works correctly, the other does
+          too.
+        </p>
+
+        <h2>Stick Drift Detection</h2>
+
+        <p>
+          A <strong>stick drift test</strong> is most useful when combined with
+          observation of the stick's center position.
+        </p>
+
+        <h3>Basic Drift Check</h3>
+
+        <p>Leave the stick untouched and look for:</p>
+
+        <ul>
+          <li>Continuous movement</li>
+          <li>Random movement</li>
+          <li>A position that remains noticeably away from center</li>
+          <li>Movement that appears without physical input</li>
+        </ul>
+
+        <p>
+          If the position remains stable when untouched, the tester isn't
+          showing obvious unwanted input at that moment.
+        </p>
+
+        <p>
+          For a more reliable assessment, repeat the test several times.
+        </p>
+
+        <h2>Deadzone Tester</h2>
+
+        <p>
+          A <strong>gamepad deadzone tester</strong> helps you understand the
+          area around the center of an analog stick where small movements may
+          not be treated as meaningful input.
+        </p>
+
+        <p>
+          Deadzones can be useful because analog sticks naturally produce small
+          variations around their center. A deadzone can prevent these tiny
+          variations from causing unwanted movement in a game.
+        </p>
+
+        <h3>Why Deadzone Matters</h3>
+
+        <p>
+          If the deadzone is too small, minor stick variation may appear as
+          movement. If it is too large, small intentional movements may not
+          register immediately.
+        </p>
+
+        <p>
+          The appropriate deadzone depends on the controller and the
+          application using it.
+        </p>
+
+        <h2>Gamepad Deadzone Test</h2>
+
+        <p>
+          When performing a <strong>gamepad deadzone test</strong>, observe the
+          stick while making very small movements around its center.
+        </p>
+
+        <p>Compare:</p>
+
+        <ul>
+          <li>Untouched center</li>
+          <li>Small movements</li>
+          <li>Larger movements</li>
+          <li>Full range movement</li>
+        </ul>
+
+        <p>
+          This can help you understand how the controller behaves around the
+          center rather than simply checking whether the stick reaches its
+          maximum position.
+        </p>
+
+        <h2>Controller Deadzone Tester</h2>
+
+        <p>
+          A <strong>controller deadzone tester</strong> can be useful when
+          troubleshooting a controller that feels less responsive near the
+          center.
+        </p>
+
+        <p>
+          For example, if a game requires you to move the analog stick slightly
+          before anything happens, the game's configured deadzone may be
+          affecting the input.
+        </p>
+
+        <p>
+          The tester can help you observe the raw or reported input, but it
+          cannot automatically determine the ideal deadzone for every game.
+        </p>
+
+        <h2>Test Controller Circularity</h2>
+
+        <p>
+          Some analog stick tests also examine <strong>circularity</strong>.
+          Circularity describes how closely the stick's maximum movement
+          follows an expected circular range when you move it around the outer
+          edge.
+        </p>
+
+        <p>To test it:</p>
+
+        <ol>
+          <li>Move the stick to the outer edge.</li>
+          <li>Slowly rotate it around the complete range.</li>
+          <li>Watch the plotted or reported movement.</li>
+          <li>Repeat in the opposite direction.</li>
+        </ol>
+
+        <p>
+          A <strong>gamepad tester circularity</strong> measurement can help
+          identify unusual variations in the stick's outer range.
+        </p>
+
+        <h3>Circularity Error</h3>
+
+        <p>
+          A <strong>gamepad tester circularity error</strong> result should be
+          interpreted as a measurement of the stick's reported movement
+          pattern, not automatically as proof that the controller is damaged.
+          Different controllers can naturally produce different results.
+        </p>
+
+        <h2>Stick Drift vs Deadzone</h2>
+
+        <p>Stick drift and deadzone are related but <strong>not the same thing</strong>.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Problem</th>
+                <th>What you're checking</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Stick drift</strong></td>
+                <td>Unwanted movement when the stick is released</td>
+              </tr>
+              <tr>
+                <td><strong>Deadzone</strong></td>
+                <td>
+                  Behavior around the center before movement becomes meaningful
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Circularity</strong></td>
+                <td>
+                  Shape/consistency of movement around the outer range
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Full range test</strong></td>
+                <td>
+                  Whether the stick reaches its expected movement range
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Keeping these concepts separate makes controller diagnosis easier.
+        </p>
+
+        <h2>Can a Stick Drift Tester Fix Drift?</h2>
+
+        <p>
+          A <strong>gamepad tester stick drift fix</strong> keyword usually
+          reflects users looking for a solution after detecting drift.
+        </p>
+
+        <p>
+          A browser tester can <strong>detect or help diagnose</strong>
+          unwanted input, but testing itself does not physically repair a worn
+          analog stick.
+        </p>
+
+        <p>
+          Depending on the cause, possible solutions may involve controller
+          settings, calibration, cleaning, repair, or replacement. The
+          appropriate solution depends on the controller and the cause of the
+          unwanted input.
+        </p>
+
+        <p>
+          The important first step is determining whether unwanted input is
+          actually present.
+        </p>
+
+        <h2>How Accurate Is Stick Drift Detection?</h2>
+
+        <p>
+          A tester can show the input being reported by the controller, but the
+          result should not be treated as a perfect measurement of physical
+          hardware condition.
+        </p>
+
+        <p>Accuracy can be affected by:</p>
+
+        <ul>
+          <li>Controller hardware</li>
+          <li>Calibration</li>
+          <li>Browser behavior</li>
+          <li>Operating system</li>
+          <li>Connection method</li>
+          <li>Gamepad API implementation</li>
+          <li>Software deadzones</li>
+        </ul>
+
+        <p>
+          For this reason, repeat the test and compare the results rather than
+          relying on one momentary reading.
+        </p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How do I test my controller for stick drift?</h3>
+
+        <p>
+          Connect the controller, leave the analog stick untouched, and watch
+          its reported position. Then move the stick through its range and
+          release it again. Unexpected movement while untouched can indicate
+          possible drift.
+        </p>
+
+        <h3>What is a deadzone?</h3>
+
+        <p>
+          A deadzone is an area around the center of an analog stick where small
+          movements may be ignored or treated as zero input.
+        </p>
+
+        <h3>Is stick drift the same as deadzone?</h3>
+
+        <p>
+          No. Drift refers to unwanted input when the stick isn't being moved.
+          Deadzone refers to how small movements around the stick's center are
+          handled.
+        </p>
+
+        <h3>How do I test controller deadzone?</h3>
+
+        <p>
+          Use the tester to observe the stick's behavior around its center,
+          starting with very small movements and gradually increasing the
+          movement.
+        </p>
+
+        <h3>What is controller circularity?</h3>
+
+        <p>
+          Circularity describes how the stick's reported movement behaves
+          around its outer range when moved through a circular motion.
+        </p>
+
+        <h3>Can an online tester fix stick drift?</h3>
+
+        <p>
+          No. A tester can help identify or diagnose unwanted input, but it
+          cannot physically repair a worn or damaged analog stick.
+        </p>
+
+        <h3>Should both analog sticks be tested?</h3>
+
+        <p>
+          Yes. Test the left and right sticks separately because a problem can
+          affect one stick without affecting the other.
+        </p>
+
+        <h2>Test Your Controller's Sticks</h2>
+
+        <p>
+          Connect your controller and check its
+          <strong>stick drift, deadzone behavior, and circularity</strong>
+          directly through the browser.
+        </p>
+
+        <p>
+          Start with the simplest test:
+          <strong>release the stick and watch the center position</strong>.
+          Then move it through the full range and examine how the reported
+          input changes.
+        </p>
+
+        <p class="notice">
+          <strong>
+            Connect → centre → detect → move → inspect.
+          </strong>
+        </p>
+
+        <p>
+          For a more complete controller diagnosis, combine this test with the
+          <a href="/">button tester</a>,
+          <a href="/vibration-rumble-tester">vibration test</a>, and other tests available
+          on the site.
+        </p>
+
+        <p>
+          <a href="/">Back to the universal gamepad tester</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+
+    <script src="js/gamepad-utils.js"></script>
+    <script src="js/gamepad-engine.js"></script>
+    <script src="js/drift.js"></script>
+    <script src="js/site.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Polling Rate &amp; Input Latency Tester - Gamepad Tester</title>
+
+    <meta
+      name="description"
+      content="Test your controller's polling rate, response timing, input latency, and delay with an online gamepad tester. Compare controller input timing in your browser."
+    />
+
+<link rel="canonical" href="https://gamepad-testers.com/polling-rate-latency-tester" />
+    <link rel="stylesheet" href="css/latency.css" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/website.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="site-header"></header>
+
+    <main class="gpt-tool" data-gpt-latency>
+      <!-- Interactive latency tester -->
+      <div class="gpt-top">
+        <div>
+          <h1>Polling Rate &amp; Input Latency Tester</h1>
+
+          <p class="gpt-lead">
+            A browser-side estimate of sampling cadence.
+          </p>
+        </div>
+
+        <span class="gpt-status" data-status aria-live="polite">
+          No controller detected
+        </span>
+      </div>
+
+      <div class="gpt-actions">
+        <button data-toggle type="button">Start measurement</button>
+        <button data-reset type="button">Reset</button>
+      </div>
+
+      <div class="gpt-grid" style="margin-top: 16px">
+        <section class="gpt-panel gpt-panel--wide">
+          <h2>Sampling estimate</h2>
+
+          <div class="gpt-metrics">
+            <div class="gpt-metric">
+              <span>Estimated Hz</span>
+              <strong data-hz>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Average Hz</span>
+              <strong data-average>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Minimum Hz</span>
+              <strong data-min>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Maximum Hz</span>
+              <strong data-max>—</strong>
+            </div>
+
+            <div class="gpt-metric">
+              <span>Frame interval</span>
+              <strong data-delay>—</strong>
+            </div>
+          </div>
+
+          <h3 style="margin-top: 20px">Recent measurement history</h3>
+
+          <p class="gpt-note" data-history>
+            Start measurement to collect samples.
+          </p>
+        </section>
+
+        <aside class="gpt-panel gpt-panel--side">
+          <h2>Important limitation</h2>
+
+          <p class="gpt-warning">
+            This measures browser animation frame sampling, not
+            laboratory grade controller latency. Scheduling, display refresh,
+            drivers, and the browser affect the result.
+          </p>
+        </aside>
+      </div>
+
+      <!-- SEO content -->
+      <section class="tool-copy wrap">
+        <p class="eyebrow">Gamepad Tester</p>
+
+        <h2>Polling Rate &amp; Input Latency Tester</h2>
+
+        <p>
+          Test your controller's
+          <strong>polling rate, response timing, input latency, and delay</strong>
+          with a browser based gamepad testing tool.
+        </p>
+
+        <p>
+          This page focuses on performance related controller testing rather
+          than basic button, joystick, or vibration checks.
+        </p>
+
+        <h2>How to Use the Tester</h2>
+
+        <h3>Connect Your Controller</h3>
+
+        <p>
+          Connect your gamepad to your computer using a supported USB or
+          wireless connection.
+        </p>
+
+        <p>
+          Make sure the browser detects the controller before starting the
+          test.
+        </p>
+
+        <h3>Test the Input Response</h3>
+
+        <p>
+          Press a controller button repeatedly and observe the input events
+          reported by the tester.
+        </p>
+
+        <p>
+          For analog controls, move the stick through different positions and
+          observe how the input is reported.
+        </p>
+
+        <p>
+          The tester can help you investigate whether the controller appears
+          to respond consistently during repeated input.
+        </p>
+
+        <h2>What Is a Gamepad Polling Rate Tester?</h2>
+
+        <p>
+          A <strong>gamepad polling rate tester</strong> is intended to examine
+          how frequently controller input is reported.
+        </p>
+
+        <p>
+          Polling rate is commonly expressed in <strong>Hz</strong>.
+          For example, a higher reported rate means the device or software
+          environment may provide input updates more frequently.
+        </p>
+
+        <p>
+          However, browser based measurements can be affected by the browser,
+          operating system, connection method, and the way the Gamepad API
+          exposes controller input.
+        </p>
+
+        <h2>What Is Polling Rate?</h2>
+
+        <p>
+          Polling rate describes how frequently input is checked or reported.
+          It is commonly expressed as:
+        </p>
+
+        <p>
+          <strong>Hz = updates per second</strong>
+        </p>
+
+        <p>
+          A higher number does not automatically mean that a controller will
+          feel better in every game. Actual input responsiveness depends on
+          the complete input path.
+        </p>
+
+        <h2>What Is a Gamepad Hz Tester?</h2>
+
+        <p>
+          A <strong>gamepad Hz tester</strong> focuses on the frequency of
+          controller input updates.
+        </p>
+
+        <p>
+          When testing, perform repeated inputs rather than relying on a
+          single button press.
+        </p>
+
+        <p>
+          The reported result can vary because browser timing and system
+          scheduling aren't perfectly constant.
+        </p>
+
+        <p>
+          For that reason, repeated measurements are more useful than treating
+          one reading as an absolute specification of the controller.
+        </p>
+
+<h2>What Is a Gamepad Latency Tester?</h2>
+        <p>
+          A <strong>gamepad latency tester</strong> focuses on the delay between
+          an action and the corresponding input being observed.
+        </p>
+
+        <p>
+          For example:
+        </p>
+
+        <p>
+          <strong>Press button → input detected → response recorded</strong>
+        </p>
+
+        <p>
+          The shorter the delay, the sooner the input is observed by the
+          testing environment.
+        </p>
+
+        <p>
+          A browser based test should be treated as an estimate of the
+          response through that particular environment rather than a
+          universal measurement of hardware latency.
+        </p>
+
+        <h2>What Is Gamepad Input Lag?</h2>
+        <p>
+          <strong>Input lag</strong> describes the delay between your physical
+          action and the resulting response.
+        </p>
+
+        <p>
+          A controller can appear to have input lag because of several parts
+          of the system:
+        </p>
+
+        <ul>
+          <li>Controller hardware</li>
+          <li>USB or wireless connection</li>
+          <li>Operating system</li>
+          <li>Browser</li>
+          <li>Game or application</li>
+          <li>Display and rendering</li>
+        </ul>
+
+        <p>
+          A browser based
+          <strong>gamepad input lag tester</strong> primarily examines what
+          happens when controller input reaches the browser.
+        </p>
+
+        <p>
+          It cannot automatically measure every part of the complete gaming
+          pipeline.
+        </p>
+
+        <h2>How Can You Test Gamepad Input Delay?</h2>
+
+        <p>
+          A <strong>gamepad delay tester</strong> can help investigate whether
+          controller input appears consistently delayed.
+        </p>
+
+        <p>
+          Repeated testing is important because individual input events can
+          vary.
+        </p>
+
+        <p>Try:</p>
+
+        <ol>
+          <li>Pressing the same button repeatedly.</li>
+          <li>Moving an analog stick repeatedly.</li>
+          <li>
+            Comparing wired and wireless connections where possible.
+          </li>
+          <li>Repeating the test under the same conditions.</li>
+          <li>Comparing results across different environments.</li>
+        </ol>
+
+        <p>
+          This can help identify whether a perceived delay is consistent or
+          intermittent.
+        </p>
+
+        <h2>Polling Rate vs Latency</h2>
+
+        <p>
+          Polling rate and latency are related but
+          <strong>they are not the same measurement</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Measurement</th>
+                <th>What it describes</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td><strong>Polling rate</strong></td>
+                <td>
+                  Frequency at which input is reported or sampled
+                </td>
+              </tr>
+
+              <tr>
+                <td><strong>Latency</strong></td>
+                <td>
+                  Delay associated with detecting or responding to input
+                </td>
+              </tr>
+
+              <tr>
+                <td><strong>Input lag</strong></td>
+                <td>
+                  General delay between an action and its resulting response
+                </td>
+              </tr>
+
+              <tr>
+                <td><strong>Delay</strong></td>
+                <td>
+                  A broader term for the time between events
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          A high polling rate does not automatically guarantee low
+          end to end latency.
+        </p>
+
+        <h2>What Can Affect the Result?</h2>
+
+        <p>
+          Browser based controller measurements can vary depending on the
+          environment.
+        </p>
+
+        <p>
+          Important factors include:
+        </p>
+
+        <h3>Connection Type</h3>
+
+        <p>
+          USB and wireless connections can behave differently.
+        </p>
+
+        <h3>Browser</h3>
+
+        <p>
+          Different browsers may expose or process controller input
+          differently.
+        </p>
+
+        <h3>Operating System</h3>
+
+        <p>
+          System scheduling and controller handling can affect timing.
+        </p>
+
+        <h3>Controller Hardware</h3>
+
+        <p>
+          Different controllers can have different input behavior.
+        </p>
+
+        <h3>Testing Conditions</h3>
+
+        <p>
+          Background applications and system load can influence timing
+          measurements.
+        </p>
+
+        <p>
+          Because of these variables, use the tester primarily for
+          <strong>comparative testing and troubleshooting</strong>, rather
+          than treating the result as a laboratory grade hardware
+          specification.
+        </p>
+
+        <h2>USB vs Wireless Testing</h2>
+
+        <p>
+          If you are investigating input delay, testing the same controller
+          using different connection methods can be useful.
+        </p>
+
+        <h3>USB</h3>
+
+        <p>
+          Run several measurements using the wired connection.
+        </p>
+
+        <h3>Wireless</h3>
+
+        <p>
+          Repeat the test using the wireless connection under similar
+          conditions.
+        </p>
+
+        <p>
+          Comparing repeated results can help you identify whether the
+          connection method appears to affect the reported response.
+        </p>
+
+        <h2>How to Get More Consistent Results</h2>
+
+        <p>For more useful measurements:</p>
+
+        <ol>
+          <li>Close unnecessary applications.</li>
+          <li>Keep the controller connection stable.</li>
+          <li>Use the same browser during comparisons.</li>
+          <li>Repeat the test several times.</li>
+          <li>
+            Avoid judging performance from a single measurement.
+          </li>
+          <li>Compare wired and wireless results separately.</li>
+          <li>Record the results under similar conditions.</li>
+        </ol>
+
+        <p>
+          Consistency is more useful than a single unusually high or low
+          reading.
+        </p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What is a gamepad polling rate?</h3>
+
+        <p>
+          Polling rate refers to how frequently controller input is sampled or
+          reported, commonly expressed in Hz.
+        </p>
+
+        <h3>What is controller input latency?</h3>
+
+        <p>
+          Input latency is the delay associated with controller input being
+          detected or processed.
+        </p>
+
+        <h3>Is polling rate the same as input lag?</h3>
+
+        <p>
+          No. Polling rate describes update frequency, while input lag
+          describes delay. A higher polling rate does not automatically
+          eliminate input lag.
+        </p>
+
+        <h3>Can I test controller polling rate online?</h3>
+
+        <p>
+          A browser based tester can provide information about controller
+          input reporting, but browser and system timing can affect the
+          measurement.
+        </p>
+
+        <h3>Can I test gamepad input lag online?</h3>
+
+        <p>
+          Yes, an online tester can help investigate controller input timing,
+          but it should not be interpreted as a complete measurement of
+          end to end gaming latency.
+        </p>
+
+        <h3>Why does my polling rate result change?</h3>
+
+        <p>
+          Timing can vary because of the browser, operating system, system
+          load, controller, connection, and measurement method.
+        </p>
+
+        <p>
+          Repeat the test and compare multiple results.
+        </p>
+
+        <h3>Is wired always lower latency than wireless?</h3>
+
+        <p>
+          Not necessarily in every environment. The result depends on the
+          controller, wireless technology, connection conditions, and complete
+          input path.
+        </p>
+
+        <h2>Test Your Controller's Response</h2>
+
+        <p>
+          Use the
+          <strong>Polling Rate &amp; Input Latency Tester</strong> to
+          investigate controller input frequency, latency, delay, and input
+          lag.
+        </p>
+
+        <p>
+          For the most useful results, perform multiple measurements under
+          consistent conditions rather than relying on a single number.
+        </p>
+
+        <p class="notice">
+          <strong>Connect → test → measure → repeat → compare.</strong>
+        </p>
+
+        <p>
+          <a href="/">Back to the universal gamepad tester</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+
+    <script src="js/gamepad-engine.js"></script>
+    <script src="js/latency.js"></script>
+    <script src="js/site.js" defer></script>
+  </body>
+</html>

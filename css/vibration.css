@@ -1,0 +1,11 @@
+@import url("gamepad-tool-base.css");
+
+.gpt-tool label {
+  display: block;
+  max-width: 440px;
+}
+
+.gpt-tool input {
+  width: min(100%, 280px);
+  accent-color: var(--gpt-accent);
+}

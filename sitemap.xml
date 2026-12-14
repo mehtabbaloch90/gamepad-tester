@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://gamepad-testers.com/</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+
+
+  <!-- Specialist Tester Pages -->
+  <url>
+    <loc>https://gamepad-testers.com/stick-drift-deadzone-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/vibration-rumble-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/polling-rate-latency-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/axis-calibration-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+
+
+
+  <!-- Informational Pages -->
+  <url>
+    <loc>https://gamepad-testers.com/browser-gamepad-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/gamepad-troubleshooting.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/gamepad-platforms.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+
+
+
+  <!-- Universal Tester -->
+  <url>
+    <loc>https://gamepad-testers.com/tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+
+
+
+
+
+
+  <!-- About / Contact / Privacy -->
+  <url>
+    <loc>https://gamepad-testers.com/about.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/contact.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/privacy-policy.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+
+
+
+
+
+
+
+
+  <!-- Blog -->
+  <url>
+    <loc>https://gamepad-testers.com/blog.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/blog/ps5-controller-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/blog/xbox-controller-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/blog/switch-controller-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/blog/ps3-ps2-controller-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+  <url>
+    <loc>https://gamepad-testers.com/blog/ps4-dualshock-4-controller-tester.html</loc>
+    <lastmod>2026-08-31</lastmod>
+  </url>
+
+</urlset>

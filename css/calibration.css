@@ -1,0 +1,10 @@
+@import url("gamepad-tool-base.css");
+.gpt-tool .gpt-axis-card {
+  padding: 13px;
+  margin: 8px 0;
+  border-radius: 10px;
+  background: #0b192a;
+}
+.gpt-tool .gpt-axis-card b {
+  color: var(--gpt-accent);
+}

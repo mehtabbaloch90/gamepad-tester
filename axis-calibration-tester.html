@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Gamepad Calibration Tester – Axis & Stick Calibration Check</title>
+
+    <meta
+      name="description"
+      content="Use this gamepad calibration tester to inspect controller axis ranges, centre offsets, and stick input in your browser. Check for unusual values without installing software."
+    />
+
+    <meta
+      name="keywords"
+      content="gamepad calibration tester, controller calibration tester, gamepad axis tester, joystick calibration test, controller axis test, gamepad calibration check"
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://gamepad-testers.com/axis-calibration-tester" />
+
+    <link rel="stylesheet" href="css/calibration.css" />
+    <link rel="stylesheet" href="css/website.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="site-header"></header>
+
+    <main class="gpt-tool" data-gpt-calibration>
+
+      <!-- Tool Header -->
+      <div class="gpt-top">
+        <div>
+          <h1>Gamepad Calibration Tester</h1>
+
+          <p class="gpt-lead">
+            Inspect your controller's axis ranges, centre values, and stick
+            input directly in your browser. Leave the controller centred when
+            connecting it, then use the live readings to check for unusual
+            axis behaviour or centre offsets.
+          </p>
+        </div>
+
+        <span
+          class="gpt-status"
+          data-status
+          aria-live="polite"
+        >
+          No controller detected
+        </span>
+      </div>
+
+      <!-- Tool Controls -->
+      <div class="gpt-actions">
+        <button data-reset type="button">
+          Reset observed ranges
+        </button>
+      </div>
+
+      <!-- Live Axis Tester -->
+      <section
+        class="gpt-panel"
+        style="margin-top: 16px"
+        aria-labelledby="live-axes-heading"
+      >
+        <h2 id="live-axes-heading">Live Gamepad Axes</h2>
+
+        <div data-axes>
+          <p class="gpt-note">
+            Connect a controller to inspect its axes.
+          </p>
+        </div>
+      </section>
+
+      <!-- Calibration Disclaimer -->
+      <p
+        class="gpt-warning"
+        style="margin-top: 16px"
+      >
+        This is an inspection and calibration assistance tool. It cannot
+        physically recalibrate a controller, change firmware, or modify
+        operating system calibration settings.
+      </p>
+
+      <!-- SEO Content -->
+      <section class="tool-copy wrap">
+
+        <p class="eyebrow">Gamepad Tester</p>
+
+        <h2>Gamepad Axis Inspection &amp; Calibration Assistance</h2>
+
+        <p>
+          This <strong>gamepad calibration tester</strong> helps you inspect
+          controller axis behaviour directly in your browser. Connect your
+          gamepad, keep the sticks centred, and view the live values reported
+          by the browser.
+        </p>
+
+        <p>
+          The tool can help you identify unusual centre values, unexpected
+          movement, or axis ranges that do not appear to reach the expected
+          limits. It is designed as an inspection aid rather than a replacement
+          for system level controller calibration.
+        </p>
+
+        <h2>How to Use the Gamepad Calibration Tester</h2>
+
+        <p>
+          For the most useful initial reading, leave your controller sticks
+          centred before connecting it. Once the browser detects the gamepad,
+          move each analog stick through its normal range and observe the
+          reported axis values.
+        </p>
+
+        <ol>
+          <li>Connect your controller to your computer.</li>
+          <li>Leave the analog sticks centred.</li>
+          <li>Wait for the browser to detect the gamepad.</li>
+          <li>Check the live axis values.</li>
+          <li>Move each stick slowly through its full range.</li>
+          <li>Reset the observed ranges and repeat the test if needed.</li>
+        </ol>
+
+        <h2>What Does a Gamepad Axis Test Check?</h2>
+
+        <p>
+          A controller axis represents an input value reported by an analog
+          control. For a typical gamepad, the analog sticks expose horizontal
+          and vertical axis values that change as the stick moves.
+        </p>
+
+        <p>
+          Inspecting these values can help you understand how your controller
+          is being reported to the browser and whether the stick appears to
+          return consistently toward its centre position.
+        </p>
+
+        <h3>Centre Position</h3>
+
+        <p>
+          When an analog stick is released, it should normally return toward
+          its centre position. A noticeable offset or continuous movement while
+          the stick is untouched can be useful information when investigating
+          possible stick problems.
+        </p>
+
+        <h3>Axis Range</h3>
+
+        <p>
+          Moving an analog stick toward its edges lets you observe the range of
+          values reported by the controller. The exact values and behaviour can
+          vary between controllers, operating systems, browsers, and input
+          mappings.
+        </p>
+
+        <h3>Observed Minimum and Maximum</h3>
+
+        <p>
+          This tester can observe the minimum and maximum values encountered
+          during the current test. Reset the observed ranges before starting a
+          new measurement if you want to compare another movement cycle.
+        </p>
+
+        <h2>Gamepad Calibration vs Axis Inspection</h2>
+
+        <p>
+          It is important to distinguish between <strong>calibration
+          inspection</strong> and actual controller calibration. This page can
+          display the input values exposed by the connected gamepad, but it
+          cannot physically recalibrate the controller.
+        </p>
+
+        <p>
+          The tool also cannot modify Windows, macOS, Linux, console, driver,
+          firmware, or other operating system calibration settings. If your
+          controller requires system level calibration, use the appropriate
+          calibration or controller settings provided by your operating system
+          or device manufacturer.
+        </p>
+
+        <h2>Why Check Controller Axis Values?</h2>
+
+        <p>
+          Axis inspection can be useful when a controller behaves differently
+          from what you expect in a game or application. A browser based test
+          provides a quick way to see whether the controller is producing live
+          analog input before investigating software specific settings.
+        </p>
+
+        <ul>
+          <li>Check whether the controller is detected.</li>
+          <li>Inspect live analog stick values.</li>
+          <li>Observe the stick centre position.</li>
+          <li>Check the observed axis range.</li>
+          <li>Look for unusual or unexpected movement.</li>
+          <li>Compare stick behaviour before troubleshooting a game.</li>
+        </ul>
+
+        <h2>Gamepad Calibration Tester and Stick Problems</h2>
+
+        <p>
+          A calibration or axis inspection test can provide useful information
+          when investigating possible stick issues. If an analog stick produces
+          movement while it is released, this may indicate unwanted centre
+          movement.
+        </p>
+
+        <p>
+          However, an axis reading alone does not establish the cause of a
+          controller problem. Stick behaviour can be affected by the physical
+          controller, input mapping, drivers, browser behaviour, or the game
+          itself.
+        </p>
+
+        <p>
+          For a more focused investigation of unwanted stick movement and
+          centre behaviour, use the site's dedicated
+          <a href="/stick-drift-deadzone-tester">stick drift and deadzone tester</a>.
+        </p>
+
+        <h2>Controller Calibration in the Browser</h2>
+
+        <p>
+          Browser based testing is useful because it lets you inspect the
+          controller input exposed to a web application without installing
+          additional testing software.
+        </p>
+
+        <p>
+          The browser can report controller buttons and analog axes when the
+          connected device and browser support the required gamepad
+          functionality. The values shown by this tester therefore represent
+          the input available to the web page rather than a direct measurement
+          of every internal controller component.
+        </p>
+
+        <h2>What If the Axis Values Look Unusual?</h2>
+
+        <p>
+          If the reported values look unexpected, first reconnect the
+          controller and repeat the test with the sticks released and centred.
+          Then move the affected stick slowly through its complete range.
+        </p>
+
+        <p>
+          If the behaviour continues, compare the result in another supported
+          browser and check whether the operating system recognises the
+          controller correctly.
+        </p>
+
+        <p>
+          Keep in mind that different controllers can expose different input
+          ranges and mappings. An unusual looking number does not necessarily
+          mean that the controller is defective.
+        </p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+
+          <details>
+            <summary>What is a gamepad calibration tester?</summary>
+            <p>
+              A gamepad calibration tester is a browser based tool that helps
+              inspect controller input, including analog stick axis values,
+              centre positions, and observed ranges.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can this tool calibrate my controller?</summary>
+            <p>
+              No. This tool provides calibration assistance and input
+              inspection only. It cannot physically recalibrate a controller
+              or change operating system calibration settings.
+            </p>
+          </details>
+
+          <details>
+            <summary>What are gamepad axes?</summary>
+            <p>
+              Gamepad axes are analog input values reported by controller
+              controls such as analog sticks. Their values change as the stick
+              moves.
+            </p>
+          </details>
+
+          <details>
+            <summary>Why should I centre the sticks before testing?</summary>
+            <p>
+              Starting with the sticks centred provides a useful reference
+              for observing the controller's initial axis values and possible
+              centre offsets.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can this tester detect stick drift?</summary>
+            <p>
+              It can help you observe unwanted analog stick movement while the
+              stick is released. For a dedicated drift and deadzone analysis,
+              use the site's stick drift tester.
+            </p>
+          </details>
+
+          <details>
+            <summary>Why does my controller show different axis values?</summary>
+            <p>
+              Controller models, browsers, operating systems, drivers, and
+              input mappings can expose controller data differently. Not every
+              gamepad reports identical axis ranges.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I reset the observed axis range?</summary>
+            <p>
+              Yes. Use the Reset observed ranges button to clear the currently
+              observed minimum and maximum values and begin a new observation.
+            </p>
+          </details>
+
+        </div>
+
+        <h2>Inspect Your Gamepad Axes Online</h2>
+
+        <p>
+          Use this <strong>gamepad axis tester</strong> to inspect live
+          controller input directly in your browser. Connect your gamepad,
+          keep the sticks centred, and then move them through their range to
+          observe the values reported by the browser.
+        </p>
+
+        <p class="notice">
+          <strong>
+            Connect → centre → detect → move → inspect.
+          </strong>
+        </p>
+
+        <p>
+          Remember that this page is an inspection and calibration assistance
+          tool. It does not physically recalibrate controllers or modify
+          operating system settings.
+        </p>
+
+        <p>
+          <a href="/">Back to the universal gamepad tester</a>
+        </p>
+
+      </section>
+    </main>
+
+    <script src="js/gamepad-utils.js"></script>
+    <script src="js/gamepad-engine.js"></script>
+    <script src="js/calibration.js"></script>
+
+    <footer class="site-footer"></footer>
+
+    <script src="js/site.js" defer></script>
+  </body>
+</html>

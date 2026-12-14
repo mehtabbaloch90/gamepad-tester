@@ -1,0 +1,314 @@
+@media (max-width: 700px) {
+  .gpt-tool {
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .gpt-tool .gpt-grid {
+    grid-template-columns: 1fr;
+  }
+  .gpt-tool .gpt-panel--wide,
+  .gpt-tool .gpt-panel--side,
+  .gpt-tool .gpt-panel[style*="grid-column"] {
+    grid-column: 1 / -1 !important;
+  }
+  .gpt-tool .gpt-top {
+    align-items: flex-start;
+  }
+  .gpt-tool .gpt-status {
+    white-space: normal;
+  }
+}
+.gpt-tool {
+  --gpt-bg: #07111f;
+  --gpt-panel: #101e31;
+  --gpt-line: #28405b;
+  --gpt-text: #ecf5ff;
+  --gpt-muted: #9db0c5;
+  --gpt-accent: #41d6a3;
+  --gpt-danger: #ff6c77;
+  color: var(--gpt-text);
+  background: var(--gpt-bg);
+  font:
+    16px/1.5 system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  padding: clamp(18px, 4vw, 44px);
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+.gpt-tool * {
+  box-sizing: border-box;
+}
+.gpt-tool button,
+.gpt-tool select,
+.gpt-tool input {
+  font: inherit;
+}
+.gpt-tool button {
+  cursor: pointer;
+  border: 1px solid var(--gpt-line);
+  background: #172b43;
+  color: var(--gpt-text);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+}
+.gpt-tool button:hover {
+  border-color: var(--gpt-accent);
+}
+.gpt-tool button:focus-visible,
+.gpt-tool select:focus-visible,
+.gpt-tool input:focus-visible {
+  outline: 3px solid #8bcfff;
+  outline-offset: 3px;
+}
+.gpt-tool select,
+.gpt-tool input {
+  background: #0a1625;
+  color: var(--gpt-text);
+  border: 1px solid var(--gpt-line);
+  border-radius: 9px;
+  padding: 9px;
+}
+.gpt-tool h1,
+.gpt-tool h2,
+.gpt-tool h3,
+.gpt-tool p {
+  margin-top: 0;
+}
+.gpt-tool h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  margin-bottom: 6px;
+}
+.gpt-tool h2 {
+  font-size: 1.08rem;
+  margin-bottom: 12px;
+}
+.gpt-tool .gpt-lead,
+.gpt-tool .gpt-note {
+  color: var(--gpt-muted);
+}
+.gpt-tool .gpt-top,
+.gpt-tool .gpt-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.gpt-tool .gpt-top {
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.gpt-tool .gpt-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+}
+.gpt-tool .gpt-panel {
+  background: var(--gpt-panel);
+  border: 1px solid var(--gpt-line);
+  border-radius: 15px;
+  padding: 18px;
+}
+.gpt-tool .gpt-panel--wide {
+  grid-column: span 8;
+}
+.gpt-tool .gpt-panel--side {
+  grid-column: span 4;
+}
+.gpt-tool .gpt-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 100px;
+  padding: 7px 10px;
+  background: #142941;
+  color: var(--gpt-muted);
+  font-size: 0.88rem;
+}
+.gpt-tool .gpt-status:before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--gpt-danger);
+}
+.gpt-tool .gpt-status.is-connected:before {
+  background: var(--gpt-accent);
+  box-shadow: 0 0 0 4px rgba(65, 214, 163, 0.14);
+}
+.gpt-tool .gpt-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+.gpt-tool .gpt-metric {
+  padding: 11px;
+  border-radius: 10px;
+  background: #0b192a;
+}
+.gpt-tool .gpt-metric span {
+  display: block;
+  color: var(--gpt-muted);
+  font-size: 0.78rem;
+}
+.gpt-tool .gpt-metric strong {
+  font-size: 1.1rem;
+}
+.gpt-tool .gpt-stick {
+  height: 180px;
+  width: 180px;
+  max-width: 100%;
+  margin: 12px auto;
+  border: 1px solid var(--gpt-line);
+  border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle, #132944 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+.gpt-tool .gpt-stick:before,
+.gpt-tool .gpt-stick:after {
+  content: "";
+  position: absolute;
+  background: #34506e;
+}
+.gpt-tool .gpt-stick:before {
+  height: 1px;
+  width: 100%;
+  top: 50%;
+}
+.gpt-tool .gpt-stick:after {
+  width: 1px;
+  height: 100%;
+  left: 50%;
+}
+.gpt-tool .gpt-stick-dot {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  position: absolute;
+  background: var(--gpt-accent);
+  left: calc(50% - 10px);
+  top: calc(50% - 10px);
+  box-shadow: 0 0 18px rgba(65, 214, 163, 0.65);
+  transition: transform 50ms linear;
+}
+.gpt-tool .gpt-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(122px, 1fr));
+  gap: 8px;
+}
+.gpt-tool .gpt-button {
+  font-size: 0.78rem;
+  padding: 9px;
+  border: 1px solid var(--gpt-line);
+  border-radius: 8px;
+  background: #0b192a;
+  color: var(--gpt-muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+.gpt-tool .gpt-button.is-pressed {
+  border-color: var(--gpt-accent);
+  color: var(--gpt-text);
+  background: rgba(65, 214, 163, 0.14);
+}
+.gpt-tool .gpt-axis-row {
+  display: grid;
+  grid-template-columns: 75px 1fr 54px;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+  font-size: 0.85rem;
+}
+.gpt-tool .gpt-track {
+  height: 8px;
+  background: #07111f;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.gpt-tool .gpt-fill {
+  height: 100%;
+  width: 50%;
+  background: var(--gpt-accent);
+  transform-origin: center;
+}
+.gpt-tool .gpt-warning {
+  border-left: 3px solid #f5c451;
+  padding-left: 10px;
+  color: #d9e4ef;
+  font-size: 0.9rem;
+}
+@media (max-width: 720px) {
+  .gpt-tool .gpt-panel--wide,
+  .gpt-tool .gpt-panel--side {
+    grid-column: span 12;
+  }
+  .gpt-tool {
+    padding: 18px;
+  }
+  .gpt-tool .gpt-stick {
+    height: 145px;
+    width: 145px;
+  }
+}
+.gpt-tool {
+  background:
+    radial-gradient(
+      700px 360px at 95% -8%,
+      rgba(96, 152, 255, 0.23),
+      transparent 65%
+    ),
+    linear-gradient(145deg, #07111f, #0a1729) !important;
+  border: 1px solid #263d5a;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+.gpt-tool .gpt-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(21, 38, 61, 0.94),
+    rgba(12, 25, 43, 0.94)
+  );
+  border-color: #294563;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.025);
+}
+.gpt-tool .gpt-panel:hover {
+  border-color: #3b628b;
+}
+.gpt-tool .gpt-metric {
+  background: rgba(5, 16, 30, 0.55);
+  border: 1px solid rgba(77, 113, 153, 0.18);
+}
+.gpt-tool .gpt-top {
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(89, 123, 163, 0.22);
+}
+.gpt-tool .gpt-status {
+  background: rgba(20, 45, 70, 0.8);
+  border: 1px solid rgba(73, 117, 157, 0.25);
+}
+.gpt-tool button {
+  background: linear-gradient(145deg, #1b3555, #10243d);
+  border-color: #36577d;
+  transition:
+    transform 0.18s,
+    background 0.18s;
+}
+.gpt-tool button:hover {
+  background: linear-gradient(145deg, #22466f, #143052);
+  transform: translateY(-1px);
+}
+.gpt-tool .gpt-stick {
+  background-color: #0a1a2d;
+  border-color: #365675;
+  box-shadow: inset 0 0 28px rgba(43, 107, 167, 0.18);
+}
+.gpt-tool .gpt-button {
+  background: rgba(7, 20, 36, 0.8);
+  border-color: #294967;
+}
+.gpt-tool .gpt-button.is-pressed {
+  box-shadow: 0 0 18px rgba(65, 214, 163, 0.18);
+}

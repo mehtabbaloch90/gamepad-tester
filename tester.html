@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Universal Gamepad Tester</title>
+  
+    <link rel="stylesheet" href="css/tester.css" />
+  </head>
+  <body>
+    <main class="gpt-tool" data-gpt-universal>
+      <div class="gpt-top">
+        <div>
+          <h1>Universal Gamepad Tester</h1>
+          <p class="gpt-lead">
+            Connect a controller, then press any button to begin.
+          </p>
+        </div>
+        <span class="gpt-status" data-status aria-live="polite"
+          >No controller detected</span
+        >
+      </div>
+      <div class="gpt-actions">
+        <label
+          >Controller
+          <select data-selector aria-label="Select a connected controller">
+            <option value="">Auto-select first controller</option>
+          </select></label
+        ><button type="button" data-reset>Reset test</button
+        ><button type="button" data-clear>Clear status</button>
+      </div>
+      <div class="gpt-grid" style="margin-top: 16px">
+        <section class="gpt-panel gpt-panel--wide">
+          <h2>Live input</h2>
+          <div class="gpt-metrics">
+            <div class="gpt-metric">
+              <span>Name</span><strong data-name>—</strong>
+            </div>
+            <div class="gpt-metric">
+              <span>Index</span><strong data-index>—</strong>
+            </div>
+            <div class="gpt-metric">
+              <span>Mapping</span><strong data-mapping>—</strong>
+            </div>
+            <div class="gpt-metric">
+              <span>Buttons / axes</span><strong data-counts>—</strong>
+            </div>
+          </div>
+          <div class="gpt-grid" style="margin-top: 16px">
+            <div class="gpt-panel" style="grid-column: span 6">
+              <h3>Left stick</h3>
+              <div class="gpt-stick">
+                <i class="gpt-stick-dot" data-stick="0"></i>
+              </div>
+              <p class="gpt-note" data-stick-value="0">X 0.00 · Y 0.00</p>
+            </div>
+            <div class="gpt-panel" style="grid-column: span 6">
+              <h3>Right stick</h3>
+              <div class="gpt-stick">
+                <i class="gpt-stick-dot" data-stick="1"></i>
+              </div>
+              <p class="gpt-note" data-stick-value="1">X 0.00 · Y 0.00</p>
+            </div>
+          </div>
+        </section>
+        <section class="gpt-panel gpt-panel--side">
+          <h2>Axes</h2>
+          <div data-axes>
+            <p class="gpt-note">Axes appear after a controller is detected.</p>
+          </div>
+          <p class="gpt-warning">
+            Input stays in your browser. Button names follow the standard
+            mapping when available.
+          </p>
+        </section>
+        <section class="gpt-panel" style="grid-column: span 12">
+          <h2>Buttons and D-pad</h2>
+          <div class="gpt-buttons" data-buttons aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+    <script src="js/gamepad-utils.js"></script>
+    <script src="js/gamepad-engine.js"></script>
+    <script src="js/tester.js"></script>
+  </body>
+</html>

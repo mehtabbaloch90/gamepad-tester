@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Troubleshooting &amp; How To Use Gamepad Tester</title>
+    <meta
+      name="description"
+      content="Troubleshoot controller detection, buttons, sticks, vibration, and common gamepad tester problems."
+    />
+    <link
+      rel="canonical"
+      href="https://gamepad-testers.com/gamepad-troubleshooting"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/website.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header"></header>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Help centre</span>
+        <h1>Troubleshooting &amp; How To Use Gamepad Tester</h1>
+        <p>
+          Work through connection, operating system, browser, and input checks.
+        </p>
+        <a class="button" href="/#tester">Open the tester</a>
+      </div>
+    </section>
+    <main class="wrap">
+      <div class="layout">
+        <article class="content">
+          <p>
+            If your controller is not appearing, a button is not responding, or
+            you are unsure how to use an online gamepad tester, this guide
+            covers the common checks.
+          </p>
+          <h2>How to use Gamepad Tester</h2>
+          <ol>
+            <li>Connect your controller to your computer.</li>
+            <li>Open the gamepad tester and wait for detection.</li>
+            <li>Press each button individually.</li>
+            <li>Move the analog sticks.</li>
+            <li>Test triggers and the D-pad.</li>
+            <li>Check the live input shown on screen.</li>
+          </ol>
+          <p>
+            For specialized problems, use the dedicated tests for
+            <a href="/stick-drift-deadzone-tester">stick drift</a>,
+            <a href="/vibration-rumble-tester">vibration</a>,
+            <a href="/axis-calibration-tester">calibration</a>, or
+            <a href="/polling-rate-latency-tester">input latency</a>.
+          </p>
+          <h2>Gamepad Tester not detecting controller</h2>
+          <h3>Check the connection</h3>
+          <p>
+            For USB, reconnect the controller, try another port, check the
+            cable, and make sure the operating system recognizes the device. For
+            wireless controllers, confirm Bluetooth or the relevant wireless
+            connection is active, pair the controller again, and reconnect if
+            necessary.
+          </p>
+          <h3>Refresh the tester</h3>
+          <p>
+            Connect the controller first, then refresh the tester page. Some
+            browsers need the controller connected before the page can access
+            gamepad information.
+          </p>
+          <h3>Try another browser</h3>
+          <p>
+            If the controller works elsewhere but is not detected by the current
+            browser, try another supported browser. Browser and Gamepad API
+            support can affect detection.
+          </p>
+          <h2>Controller not working</h2>
+          <p>
+            A controller not detected problem does not necessarily mean the
+            controller is broken. Check the chain:
+            <strong
+              >Controller → Connection → Operating System → Browser → Gamepad
+              Tester</strong
+            >. If the operating system does not recognize it, the browser
+            generally cannot test it either.
+          </p>
+          <h3>Nothing responds</h3>
+          <p>
+            Check the connection and whether the computer detects the
+            controller.
+          </p>
+          <h3>Some buttons do not respond</h3>
+          <p>
+            Press each button individually. If only one or two inputs fail
+            repeatedly, the problem may be isolated to those controls.
+          </p>
+          <h3>Analog stick does not respond</h3>
+          <p>
+            Move the stick through its full range and observe the axis values.
+            If it moves while untouched, investigate possible stick drift.
+          </p>
+          <h3>Vibration does not work</h3>
+          <p>
+            Button and stick input can work even when vibration is unavailable.
+            Check the connection and whether vibration is supported by the
+            browser and controller environment.
+          </p>
+          <h2>Quick controller checklist</h2>
+          <ul>
+            <li>Controller connected?</li>
+            <li>Computer recognizes it?</li>
+            <li>Browser detects it?</li>
+            <li>Buttons respond?</li>
+            <li>Sticks respond?</li>
+            <li>Triggers respond?</li>
+            <li>Vibration works if supported?</li>
+          </ul>
+          <h2>Is Gamepad Tester safe?</h2>
+          <p>
+            A browser based tester should only need access to controller
+            information required for testing. Review the site’s privacy policy
+            and avoid downloading an unknown executable for basic browser input
+            checks.
+          </p>
+          <h2>When should you use a specialized test?</h2>
+          <p>
+            Once the controller is detected, use the appropriate page for stick
+            drift, vibration, polling and latency, or axis inspection.
+            Platform specific compatibility can vary, so compare another browser
+            or device when needed.
+          </p>
+          <h2>Frequently asked questions</h2>
+          <h3>How do I use a gamepad tester?</h3>
+          <p>
+            Connect the controller, open the tester, wait for detection, then
+            press buttons and move the sticks to see live input.
+          </p>
+          <h3>Why is my gamepad not detected?</h3>
+          <p>
+            Check the connection, operating system recognition, browser
+            compatibility, and whether another application has exclusive access.
+          </p>
+          <h3>Can I test without downloading software?</h3>
+          <p>
+            Yes. A browser based tester can perform basic input checks when the
+            browser and controller support the required functionality.
+          </p>
+        </article>
+        <aside class="aside">
+          <h2>Quick links</h2>
+          <a href="/#tester">Universal tester</a
+          ><a href="/browser-gamepad-tester">Browser Gamepad API</a
+          ><a href="/gamepad-platforms">Platform guide</a
+          ><a href="/contact">Contact support</a>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"></footer>
+    <script src="js/site.js" defer></script>
+  </body>
+</html>

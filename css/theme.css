@@ -1,0 +1,83 @@
+/* theme.css – Design tokens and dark‑mode support */
+:root {
+  /* Color palette – teal primary */
+  --color-primary-h: 170;
+  --color-primary-s: 60%;
+  --color-primary-l: 45%;
+  --color-primary: hsl(
+    var(--color-primary-h),
+    var(--color-primary-s),
+    var(--color-primary-l)
+  );
+  --color-primary-dark: hsl(
+    var(--color-primary-h),
+    var(--color-primary-s),
+    calc(var(--color-primary-l) - 15%)
+  );
+  --color-bg: hsl(210, 30%, 95%);
+  --color-bg-dark: hsl(210, 30%, 12%);
+  --color-surface: hsl(210, 30%, 100%);
+  --color-surface-dark: hsl(210, 30%, 15%);
+  --color-text: hsl(210, 15%, 10%);
+  --color-text-dark: hsl(210, 15%, 90%);
+  --color-muted: hsl(210, 15%, 50%);
+  --radius: 12px;
+  --spacing: 1rem;
+  --font-base: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: var(--color-bg-dark);
+    --color-surface: var(--color-surface-dark);
+    --color-text: var(--color-text-dark);
+  }
+}
+
+/* Apply tokens */
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-base);
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--color-primary);
+}
+button,
+select,
+input {
+  font-family: inherit;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-muted);
+  padding: calc(var(--spacing) * 0.5) var(--spacing);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+button:hover,
+select:hover,
+input:hover {
+  background: var(--color-primary-dark);
+  color: #fff;
+}
+
+/* utility classes */
+.mt-1 {
+  margin-top: var(--spacing);
+}
+.mb-1 {
+  margin-bottom: var(--spacing);
+}
+.p-2 {
+  padding: calc(var(--spacing) * 2);
+}
+
+/* dark‑mode toggle (optional – JavaScript can add .dark class) */
+.dark {
+  --color-bg: var(--color-bg-dark);
+  --color-surface: var(--color-surface-dark);
+  --color-text: var(--color-text-dark);
+}
